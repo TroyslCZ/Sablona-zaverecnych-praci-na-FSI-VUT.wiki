@@ -1,1 +1,1 @@
-kk
+Šablona závěrečných prací na FSI VUT | verze 1.0 | 26. 5. 2023 | Antonín Sochor
