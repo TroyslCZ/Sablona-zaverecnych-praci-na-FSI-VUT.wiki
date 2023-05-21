@@ -1,1 +1,1 @@
-Welcome to the Sablona-zaverecnych-praci-na-FSI-VUT wiki!
+WIKI stránka šablony závěrečných prací v systému LATEX.
